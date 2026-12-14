@@ -1,0 +1,63 @@
+Title: HTML Language - MCQs Test
+Total Questions: 10
+Total Marks: 10
+
+1. What does HTML stand for?
+A) Hyper Text Markup Language ✓
+B) High Text Machine Language
+C) Hyper Tool Multi Language
+D) Home Text Markup Language
+
+2. Which tag is used to create a paragraph in HTML?
+A) <h1>
+B) <p> ✓
+C) <br>
+D) <div>
+
+3. Which tag is used to create a hyperlink?
+A) <link>
+B) <a> ✓
+C) <href>
+D) <url>
+
+4. Which tag is used to insert an image in HTML?
+A) <picture>
+B) <img> ✓
+C) <image>
+D) <src>
+
+5. Which tag is used for the largest heading?
+A) <h6>
+B) <head>
+C) <h1> ✓
+D) <heading>
+
+6. Which HTML tag is used to create an unordered list?
+A) <ol>
+B) <ul> ✓
+C) <li>
+D) <list>
+
+7. Which tag is used to create a line break?
+A) <break>
+B) <lb>
+C) <br> ✓
+D) <hr>
+
+8. Which tag is used to set the title of a webpage?
+A) <body>
+B) <title> ✓
+C) <head>
+D) <meta>
+
+9. Which attribute specifies the image path in HTML?
+A) href
+B) link
+C) src ✓
+D) alt
+
+10. Which tag contains the visible content of an HTML webpage?
+A) <head>
+B) <html>
+C) <body> ✓
+D) <title>

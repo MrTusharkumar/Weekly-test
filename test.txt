@@ -1,0 +1,72 @@
+# **Digital Data Representation – MCQs Test**
+
+**1. What is the smallest unit of digital data?**
+
+- A) Byte
+- B) Bit ✓
+- C) Kilobyte
+- D) Megabyte
+
+**2. What is the value of one byte?**
+
+- A) 4 bits
+- B) 8 bits ✓
+- C) 16 bits
+- D) 32 bits
+
+**3. Which number system is used by computers?**
+
+- A) Decimal
+- B) Binary ✓
+- C) Roman
+- D) Octal
+
+**4. What are the two digits used in the binary number system?**
+
+- A) 1 and 2
+- B) 0 and 1 ✓
+- C) 0 and 9
+- D) 1 and 9
+
+**5. What is the binary equivalent of decimal number 2?**
+
+- A) 01
+- B) 10 ✓
+- C) 11
+- D) 100
+
+**6. What does ASCII stand for?**
+
+- A) American Standard Code for Information Interchange ✓
+- B) Advanced System Code for Internet Information
+- C) American Software Coding Information Interface
+- D) Automatic Standard Computer Information
+
+**7. Which unit is larger?**
+
+- A) Bit
+- B) Byte
+- C) Kilobyte ✓
+- D) Megabyte
+
+**8. Which of the following is used to represent images digitally?**
+
+- A) Pixels ✓
+- B) Paragraphs
+- C) Formulas
+- D) Slides
+
+**9. What is the main purpose of data representation?**
+
+- A) To decorate computers
+- B) To store and process information ✓
+- C) To increase screen brightness
+- D) To print documents
+
+**10. Which of the following is a storage unit?**
+
+- A) Keyboard
+- B) Mouse
+- C) Gigabyte ✓
+- D) Monitor
+

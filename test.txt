@@ -4,7 +4,7 @@
 
 - A) Byte
 - B) Bit ✓
-- C) Kilobyte
+- C) Kilobytes
 - D) Megabyte
 
 **2. What is the value of one byte?**
@@ -12,7 +12,7 @@
 - A) 4 bits
 - B) 8 bits ✓
 - C) 16 bits
-- D) 32 bits
+- D) 32 bitses
 
 **3. Which number system is used by computers?**
 

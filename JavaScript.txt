@@ -3,83 +3,83 @@ JavaScript Test
 1. Which keyword should you use to declare a variable in JavaScript whose value will never change?
 A) let
 B) var
-**C) const ✅**
+C) const ✅
 D) static
 2. What will happen if you try to use a `let` variable before you declare it in your code?
 A) It returns zero
 B) It returns undefined
-**C) It gives a reference or initialization error ✅**
+C) It gives a reference or initialization error ✅
 D) It works normally
 3. Which symbol is used for checking both equal value and equal type in JavaScript?
 A) ==
 B) =
-**C) === ✅**
+C) === ✅
 D) !===
 4. What does a simple "if" statement do when the condition inside it is false?
 A) It stops the whole program
-**B) It skips the code inside the if block ✅**
+B) It skips the code inside the if block ✅
 C) It repeats the code forever
 D) It turns into an error
 5. Which loop is guaranteed to run its code block at least one time, even if the condition is false from the start?
 A) for loop
 B) while loop
-**C) do...while loop ✅**
+C) do...while loop ✅
 D) for...in loop
 6. Which keyword is used to stop or exit a loop immediately before it finishes all its rounds?
 A) stop
-**B) break ✅**
+B) break ✅
 C) exit
 D) return
 7. How do you check how many items are inside an array named `colors`?
 A) colors.count
 B) colors.size
-**C) colors.length ✅**
+C) colors.length ✅
 D) colors.total
 8. Which array method is used to add a new item to the very end of an array?
-**A) push() ✅**
+A) push() ✅
 B) pop()
 C) shift()
 D) unshift()
 9. Which built-in function is used to change a text string like `"123"` into a real number?
 A) toNumber()
-**B) parseInt() ✅**
+B) parseInt() ✅
 C) stringNumber()
 D) changeNumber()
 10. What does the `setTimeout()` function do in JavaScript or Node.js?
 A) Loops an array instantly
-**B) Runs a piece of code after a certain delay in time ✅**
+B) Runs a piece of code after a certain delay in time ✅
 C) Stops the server permanently
 D) Saves data to a file
 11. Which variable declaration style is older and can cause confusion because of hoisting to the top of its scope?
 A) let
 B) const
-**C) var ✅**
+C) var ✅
 D) final
 12. If you want to check multiple different choices after your first `if` statement, what do you write next?
 A) else switch
-**B) else if ✅**
+B) else if ✅
 C) check again
 D) next if
 13. What happens if you forget to change your loop counter inside a `while` loop (like forgetting `i++`)?
 A) The loop runs only once
-**B) The program creates an infinite loop that never stops ✅**
+B) The program creates an infinite loop that never stops ✅
 C) The browser fixes it automatically
 D) It throws a syntax error immediately
 14. Which array method removes the very first item from an array and shifts everything else down?
 A) pop()
-**B) shift() ✅**
+B) shift() ✅
 C) slice()
 D) deleteFirst()
 15. In Node.js, which predefined function is used to load or import another file or module into your current file?
 A) importFile()
 B) include()
-**C) require() ✅**
+C) require() ✅
 D) loadModule()
 16. Which built-in math function helps you find the biggest number out of a list of numbers?
 A) Math.big()
 B) Math.largest()
 C) Math.maximum()
-**D) Math.max() ✅**
+D) Math.max() ✅
 17. What will be the output of this code?
 
 ```javascript
@@ -91,7 +91,7 @@ console.log(sayHello());
 ```
 
 A) undefined
-**B) Hi there ✅**
+B) Hi there ✅
 C) sayHello
 D) null
 
@@ -106,7 +106,7 @@ console.log(multiply(5));
 ```
 
 A) 5
-**B) 10 ✅**
+B) 10 ✅
 C) 7
 D) undefined
 
@@ -119,7 +119,7 @@ console.log(add(3, 4));
 ```
 
 A) 34
-**B) 7 ✅**
+B) 7 ✅
 C) undefined
 D) Error
 
@@ -135,7 +135,7 @@ console.log(test());
 
 A) 10
 B) 0
-**C) undefined ✅**
+C) undefined ✅
 D) Error
 
 21. Look at this code snippet. What will be printed on the screen?
@@ -156,26 +156,26 @@ console.log(counter());
 
 A) 0
 B) 1
-**C) 2 ✅**
+C) 2 ✅
 D) undefined
 
 22. What is the default value given to a variable that you declare using `let` but do not give any value to yet?
 A) null
 B) 0
-**C) undefined ✅**
+C) undefined ✅
 D) false
 23. Which choice represents a "truthy" value in JavaScript conditionals?
 A) 0
 B) "" (empty string)
-**C) "hello" ✅**
+C) "hello" ✅
 D) null
 24. Which loop style is best and easiest for going through items inside an array or values in a list?
 A) for...in
-**B) for...of ✅**
+B) for...of ✅
 C) while
 D) do...while
 25. Which array method creates a brand new array by changing every item based on a function you give it?
 A) filter()
-**B) map() ✅**
+B) map() ✅
 C) reduce()
 D) slice()

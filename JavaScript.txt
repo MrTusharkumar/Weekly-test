@@ -30,26 +30,26 @@ A) stop
 B) break  [correct]
 C) exit
 D) return
-7. How do you check how many items are inside an array named `colors`?
-A) colors.count
-B) colors.size
-C) colors.length  [correct]
-D) colors.total
-8. Which array method is used to add a new item to the very end of an array?
-A) push()  [correct]
-B) pop()
-C) shift()
-D) unshift()
-9. Which built-in function is used to change a text string like `"123"` into a real number?
-A) toNumber()
-B) parseInt()  [correct]
-C) stringNumber()
-D) changeNumber()
-10. What does the `setTimeout()` function do in JavaScript or Node.js?
-A) Loops an array instantly
-B) Runs a piece of code after a certain delay in time  [correct]
-C) Stops the server permanently
-D) Saves data to a file
+7. Which string method converts all letters in a string to uppercase?
+A) toUpper()
+B) toUpperCase()  [correct]
+C) upperCase()
+D) makeUpper()
+8. Which string method removes extra spaces from the start and end of a string?
+A) clean()
+B) strip()
+C) trim()  [correct]
+D) cutSpaces()
+9. Which built-in function is used to round a decimal number up to the next whole number?
+A) Math.floor()
+B) Math.ceil()  [correct]
+C) Math.roundUp()
+D) Math.top()
+10. What does `console.log()` do in JavaScript or Node.js?
+A) Saves a file to the hard drive
+B) Prints messages or values to the console or terminal  [correct]
+C) Stops a function early
+D) Creates a new variable
 11. Which variable declaration style is older and can cause confusion because of hoisting to the top of its scope?
 A) let
 B) const
@@ -65,21 +65,21 @@ A) The loop runs only once
 B) The program creates an infinite loop that never stops  [correct]
 C) The browser fixes it automatically
 D) It throws a syntax error immediately
-14. Which array method removes the very first item from an array and shifts everything else down?
-A) pop()
-B) shift()  [correct]
-C) slice()
-D) deleteFirst()
-15. In Node.js, which predefined function is used to load or import another file or module into your current file?
-A) importFile()
-B) include()
-C) require()  [correct]
-D) loadModule()
-16. Which built-in math function helps you find the biggest number out of a list of numbers?
-A) Math.big()
-B) Math.largest()
-C) Math.maximum()
-D) Math.max()  [correct]
+14. Which string method checks whether a string contains a specific word or piece of text?
+A) has()
+B) contains()
+C) includes()  [correct]
+D) findText()
+15. Which loop repeats a block of code while a given condition stays true, checking the condition before each round?
+A) while loop  [correct]
+B) repeat...until loop
+C) check...loop
+D) once...while loop
+16. Which keyword skips the rest of the current loop round and jumps straight to the next round?
+A) skip
+B) pass
+C) continue  [correct]
+D) next
 17. What will be the output of this code?
 
 ```javascript
@@ -174,8 +174,8 @@ A) for...in
 B) for...of  [correct]
 C) while
 D) do...while
-25. Which array method creates a brand new array by changing every item based on a function you give it?
-A) filter()
-B) map()  [correct]
-C) reduce()
-D) slice()
+25. Which string method splits a string into an array of substrings using a separator?
+A) split()  [correct]
+B) slice()
+C) breakApart()
+D) divide()
